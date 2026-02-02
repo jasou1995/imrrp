@@ -1,0 +1,129 @@
+{
+	"pages": [
+		{
+			"path": "pages/login/index",
+			"style": {
+				"navigationBarTitleText": "登录"
+			}
+		},
+		{
+			"path": "pages/home/index",
+			"style": {
+				"navigationBarTitleText": "健康社区",
+				"enablePullDownRefresh": true
+			}
+		},
+
+		{
+			"path": "pages/home/article-detail",
+			"style": {
+				"navigationBarTitleText": "文章详情"
+			}
+		},
+		{
+			"path": "pages/appointment/index",
+			"style": {
+				"navigationBarTitleText": "预约服务"
+			}
+		},
+		{
+			"path": "pages/appointment/resource-detail",
+			"style": {
+				"navigationBarTitleText": "医疗资源详情"
+			}
+		},
+		{
+			"path": "pages/appointment/appointment-form",
+			"style": {
+				"navigationBarTitleText": "预约表单"
+			}
+		},
+		{
+			"path": "pages/message/index",
+			"style": {
+				"navigationBarTitleText": "消息中心"
+			}
+		},
+		{
+			"path": "pages/message/chat",
+			"style": {
+				"navigationBarTitleText": "聊天"
+			}
+		},
+		{
+			"path": "pages/profile/index",
+			"style": {
+				"navigationBarTitleText": "个人中心"
+			}
+		},
+		{
+			"path": "pages/profile/health-record",
+			"style": {
+				"navigationBarTitleText": "健康档案"
+			}
+		},
+		{
+			"path": "pages/profile/my-appointments",
+			"style": {
+				"navigationBarTitleText": "我的预约"
+			}
+		},
+		{
+			"path": "pages/profile/doctor-appointments",
+			"style": {
+				"navigationBarTitleText": "我的预约"
+			}
+		},
+		{
+			"path": "pages/ai-consult/index",
+			"style": {
+				"navigationBarTitleText": "AI健康咨询"
+			}
+		},
+		{
+			"path": "pages/register/index",
+			"style": {
+				"navigationBarTitleText": "注册"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "医疗资源智能预约平台",
+		"navigationBarBackgroundColor": "#2ECC71",
+		"backgroundColor": "#F5F7FA"
+	},
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#2ECC71",
+		"borderStyle": "black",
+		"backgroundColor": "#FFFFFF",
+		"list": [
+			{
+				"pagePath": "pages/home/index",
+				"iconPath": "static/tabbar/home.png",
+				"selectedIconPath": "static/tabbar/home-active.png",
+				"text": "首页"
+			},
+			{
+				"pagePath": "pages/appointment/index",
+				"iconPath": "static/tabbar/appointment.png",
+				"selectedIconPath": "static/tabbar/appointment-active.png",
+				"text": "预约服务"
+			},
+			{
+				"pagePath": "pages/message/index",
+				"iconPath": "static/tabbar/message.png",
+				"selectedIconPath": "static/tabbar/message-active.png",
+				"text": "消息中心"
+			},
+			{
+				"pagePath": "pages/profile/index",
+				"iconPath": "static/tabbar/profile.png",
+				"selectedIconPath": "static/tabbar/profile-active.png",
+				"text": "个人中心"
+			}
+		]
+	},
+	"uniIdRouter": {}
+}

@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "AI健康咨询",
+  "usingComponents": {
+    "message-bubble": "../../components/message-bubble/message-bubble"
+  }
+}

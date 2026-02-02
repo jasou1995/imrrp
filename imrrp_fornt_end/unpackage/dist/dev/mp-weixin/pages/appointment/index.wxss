@@ -1,0 +1,481 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 健康绿主色调 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.appointment-page.data-v-3746ec96 {
+  min-height: 100vh;
+  background-color: #F5F7FA;
+}
+.appointment-page .tab-bar.data-v-3746ec96 {
+  display: flex;
+  background-color: #FFFFFF;
+  border-bottom: 1rpx solid #F5F7FA;
+}
+.appointment-page .tab-bar .tab-item.data-v-3746ec96 {
+  flex: 1;
+  text-align: center;
+  padding: 24rpx 0;
+  font-size: 30rpx;
+  color: #666666;
+  position: relative;
+}
+.appointment-page .tab-bar .tab-item.active.data-v-3746ec96 {
+  color: #2ECC71;
+  font-weight: bold;
+}
+.appointment-page .tab-bar .tab-item.active.data-v-3746ec96::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60rpx;
+  height: 4rpx;
+  background-color: #2ECC71;
+}
+.appointment-page .tab-content.data-v-3746ec96 {
+  padding: 24rpx;
+}
+.appointment-page .tab-content .ai-content .input-section.data-v-3746ec96 {
+  background-color: #FFFFFF;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  margin-bottom: 24rpx;
+}
+.appointment-page .tab-content .ai-content .input-section .symptom-input.data-v-3746ec96 {
+  width: 100%;
+  min-height: 300rpx;
+  font-size: 28rpx;
+  color: #333333;
+}
+.appointment-page .tab-content .ai-content .input-section .char-count.data-v-3746ec96 {
+  text-align: right;
+  font-size: 24rpx;
+  color: #999999;
+  margin-top: 16rpx;
+}
+.appointment-page .tab-content .ai-content .btn-get-recommend.data-v-3746ec96 {
+  width: 100%;
+  height: 88rpx;
+  line-height: 88rpx;
+  background-color: #2ECC71;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8rpx;
+  font-size: 32rpx;
+  margin-bottom: 24rpx;
+}
+.appointment-page .tab-content .ai-content .recommendations-section.data-v-3746ec96 {
+  margin-top: 24rpx;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .section-header.data-v-3746ec96 {
+  margin-bottom: 32rpx;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .section-header .section-title-wrapper.data-v-3746ec96 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .section-header .section-title-wrapper .section-icon.data-v-3746ec96 {
+  font-size: 36rpx;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .section-header .section-title-wrapper .section-title.data-v-3746ec96 {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333333;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .section-header .section-title-wrapper .section-count.data-v-3746ec96 {
+  font-size: 26rpx;
+  color: #666666;
+  background-color: #F0F9FF;
+  padding: 6rpx 16rpx;
+  border-radius: 20rpx;
+  color: #2ECC71;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendations-list.data-v-3746ec96 {
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card.data-v-3746ec96 {
+  background: linear-gradient(135deg, #FFFFFF 0%, #F8FFFE 100%);
+  border-radius: 24rpx;
+  overflow: hidden;
+  box-shadow: 0 4rpx 20rpx rgba(46, 204, 113, 0.08);
+  position: relative;
+  border: 2rpx solid #E8F8F5;
+  transition: all 0.3s ease;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card.top-recommendation.data-v-3746ec96 {
+  border: 2rpx solid #2ECC71;
+  box-shadow: 0 8rpx 32rpx rgba(46, 204, 113, 0.15);
+  background: linear-gradient(135deg, #FFFFFF 0%, #F0FDF4 100%);
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card.top-recommendation.data-v-3746ec96::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6rpx;
+  background: linear-gradient(90deg, #2ECC71 0%, #27AE60 100%);
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .top-badge.data-v-3746ec96 {
+  position: absolute;
+  top: 20rpx;
+  right: 20rpx;
+  background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+  padding: 8rpx 20rpx;
+  border-radius: 20rpx;
+  display: flex;
+  align-items: center;
+  gap: 6rpx;
+  box-shadow: 0 2rpx 8rpx rgba(255, 215, 0, 0.3);
+  z-index: 10;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .top-badge .top-icon.data-v-3746ec96 {
+  font-size: 24rpx;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .top-badge .top-text.data-v-3746ec96 {
+  font-size: 22rpx;
+  color: #FFFFFF;
+  font-weight: bold;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .card-content.data-v-3746ec96 {
+  padding: 32rpx;
+  padding-top: 40rpx;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .doctor-header.data-v-3746ec96 {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 24rpx;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .doctor-header .avatar-wrapper.data-v-3746ec96 {
+  position: relative;
+  margin-right: 24rpx;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .doctor-header .avatar-wrapper .doctor-avatar.data-v-3746ec96 {
+  width: 140rpx;
+  height: 140rpx;
+  border-radius: 70rpx;
+  border: 4rpx solid #E8F8F5;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.08);
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .doctor-header .avatar-wrapper .cert-icon.data-v-3746ec96 {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 40rpx;
+  height: 40rpx;
+  background-color: #2ECC71;
+  border-radius: 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  font-size: 24rpx;
+  font-weight: bold;
+  border: 3rpx solid #FFFFFF;
+  box-shadow: 0 2rpx 8rpx rgba(46, 204, 113, 0.3);
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .doctor-header .doctor-info.data-v-3746ec96 {
+  flex: 1;
+  padding-top: 8rpx;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .doctor-header .doctor-info .doctor-name-row.data-v-3746ec96 {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  margin-bottom: 16rpx;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .doctor-header .doctor-info .doctor-name-row .doctor-name.data-v-3746ec96 {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333333;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .doctor-header .doctor-info .doctor-name-row .cert-badge.data-v-3746ec96 {
+  padding: 4rpx 14rpx;
+  background: linear-gradient(135deg, #E8F8F5 0%, #D5F4E6 100%);
+  color: #2ECC71;
+  border-radius: 12rpx;
+  font-size: 22rpx;
+  font-weight: 500;
+  border: 1rpx solid #2ECC71;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .doctor-header .doctor-info .doctor-location-row.data-v-3746ec96 {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .doctor-header .doctor-info .doctor-location-row .location-icon.data-v-3746ec96 {
+  font-size: 24rpx;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .doctor-header .doctor-info .doctor-location-row .doctor-location.data-v-3746ec96 {
+  font-size: 26rpx;
+  color: #666666;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .doctor-keywords.data-v-3746ec96 {
+  background-color: #FAFFFE;
+  border-radius: 16rpx;
+  padding: 20rpx;
+  border: 1rpx solid #E8F8F5;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .doctor-keywords .keywords-label.data-v-3746ec96 {
+  font-size: 24rpx;
+  color: #999999;
+  margin-bottom: 12rpx;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .doctor-keywords .keywords-list.data-v-3746ec96 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .doctor-keywords .keywords-list .keyword-tag.data-v-3746ec96 {
+  padding: 10rpx 20rpx;
+  background: linear-gradient(135deg, #E8F8F5 0%, #D5F4E6 100%);
+  color: #2ECC71;
+  border-radius: 20rpx;
+  font-size: 24rpx;
+  font-weight: 500;
+  border: 1rpx solid #B8E6D1;
+  box-shadow: 0 2rpx 4rpx rgba(46, 204, 113, 0.1);
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .card-footer.data-v-3746ec96 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24rpx 32rpx;
+  background-color: #FAFFFE;
+  border-top: 1rpx solid #E8F8F5;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .card-footer .appointment-btn.data-v-3746ec96 {
+  flex: 1;
+  height: 80rpx;
+  line-height: 80rpx;
+  background: linear-gradient(135deg, #2ECC71 0%, #27AE60 100%);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 16rpx;
+  font-size: 30rpx;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8rpx;
+  box-shadow: 0 4rpx 12rpx rgba(46, 204, 113, 0.3);
+  margin-right: 16rpx;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .card-footer .appointment-btn .btn-icon.data-v-3746ec96 {
+  font-size: 28rpx;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .card-footer .appointment-btn .btn-text.data-v-3746ec96 {
+  font-size: 30rpx;
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .card-footer .appointment-btn.data-v-3746ec96:active {
+  opacity: 0.8;
+  transform: scale(0.98);
+}
+.appointment-page .tab-content .ai-content .recommendations-section .recommendation-card .card-footer .contact-btn.data-v-3746ec96 {
+  width: 180rpx;
+  height: 80rpx;
+  line-height: 80rpx;
+  border-radius: 16rpx;
+  border: 1rpx solid #2ECC71;
+  background-color: #FFFFFF;
+  color: #2ECC71;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8rpx;
+  font-size: 28rpx;
+}
+.appointment-page .tab-content .ai-content .loading.data-v-3746ec96 {
+  text-align: center;
+  padding: 80rpx 0;
+  color: #999999;
+  font-size: 28rpx;
+}
+.appointment-page .tab-content .ai-content .no-recommendations.data-v-3746ec96 {
+  background-color: #FFFFFF;
+  border-radius: 16rpx;
+  padding: 80rpx 40rpx;
+  text-align: center;
+  margin-top: 24rpx;
+}
+.appointment-page .tab-content .ai-content .no-recommendations .no-recommendations-icon.data-v-3746ec96 {
+  font-size: 80rpx;
+  margin-bottom: 24rpx;
+}
+.appointment-page .tab-content .ai-content .no-recommendations .no-recommendations-text.data-v-3746ec96 {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 16rpx;
+}
+.appointment-page .tab-content .ai-content .no-recommendations .no-recommendations-desc.data-v-3746ec96 {
+  font-size: 26rpx;
+  color: #666666;
+  line-height: 1.6;
+  margin-bottom: 40rpx;
+}
+.appointment-page .tab-content .ai-content .no-recommendations .btn-manual-appointment.data-v-3746ec96 {
+  width: 100%;
+  height: 88rpx;
+  line-height: 88rpx;
+  background-color: #2ECC71;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8rpx;
+  font-size: 30rpx;
+}
+.appointment-page .tab-content .search-bar.data-v-3746ec96 {
+  display: flex;
+  background-color: #FFFFFF;
+  border-radius: 16rpx;
+  padding: 16rpx;
+  margin-bottom: 24rpx;
+  gap: 16rpx;
+}
+.appointment-page .tab-content .search-bar .search-input.data-v-3746ec96 {
+  flex: 1;
+  height: 64rpx;
+  line-height: 64rpx;
+  padding: 0 24rpx;
+  background-color: #F5F7FA;
+  border-radius: 8rpx;
+  font-size: 28rpx;
+  color: #333333;
+}
+.appointment-page .tab-content .search-bar .search-btn.data-v-3746ec96 {
+  width: 120rpx;
+  height: 64rpx;
+  line-height: 64rpx;
+  text-align: center;
+  background-color: #2ECC71;
+  color: #FFFFFF;
+  border-radius: 8rpx;
+  font-size: 28rpx;
+}
+.appointment-page .tab-content .filter-bar.data-v-3746ec96 {
+  background-color: #FFFFFF;
+  border-radius: 16rpx;
+  padding: 16rpx;
+  margin-bottom: 24rpx;
+}
+.appointment-page .tab-content .filter-bar .filter-item.data-v-3746ec96 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28rpx;
+  color: #333333;
+}
+.appointment-page .tab-content .filter-bar .filter-item .arrow.data-v-3746ec96 {
+  margin-left: 8rpx;
+  font-size: 20rpx;
+  color: #999999;
+}
+.appointment-page .tab-content .doctors-list .loading.data-v-3746ec96,
+.appointment-page .tab-content .doctors-list .empty.data-v-3746ec96 {
+  text-align: center;
+  padding: 80rpx 0;
+  color: #999999;
+  font-size: 28rpx;
+}
+.appointment-page .tab-content .doctors-list .doctor-card.data-v-3746ec96 {
+  background-color: #FFFFFF;
+  border-radius: 16rpx;
+  padding: 32rpx;
+  margin-bottom: 24rpx;
+}
+.appointment-page .tab-content .doctors-list .doctor-card .doctor-header.data-v-3746ec96 {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24rpx;
+}
+.appointment-page .tab-content .doctors-list .doctor-card .doctor-header .doctor-avatar.data-v-3746ec96 {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 60rpx;
+  margin-right: 24rpx;
+}
+.appointment-page .tab-content .doctors-list .doctor-card .doctor-header .doctor-info.data-v-3746ec96 {
+  flex: 1;
+}
+.appointment-page .tab-content .doctors-list .doctor-card .doctor-header .doctor-info .doctor-name.data-v-3746ec96 {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 12rpx;
+}
+.appointment-page .tab-content .doctors-list .doctor-card .doctor-header .doctor-info .doctor-location.data-v-3746ec96 {
+  font-size: 26rpx;
+  color: #666666;
+}
+.appointment-page .tab-content .doctors-list .doctor-card .doctor-header .cert-badge.data-v-3746ec96 {
+  padding: 4rpx 16rpx;
+  background-color: #E8F8F5;
+  color: #2ECC71;
+  border-radius: 8rpx;
+  font-size: 24rpx;
+}
+.appointment-page .tab-content .doctors-list .doctor-card .doctor-keywords.data-v-3746ec96 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+  margin-bottom: 24rpx;
+}
+.appointment-page .tab-content .doctors-list .doctor-card .doctor-keywords .keyword-tag.data-v-3746ec96 {
+  padding: 8rpx 16rpx;
+  background-color: #F5F7FA;
+  color: #666666;
+  border-radius: 8rpx;
+  font-size: 24rpx;
+}
+.appointment-page .tab-content .doctors-list .doctor-card .doctor-actions.data-v-3746ec96 {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16rpx;
+}
+.appointment-page .tab-content .doctors-list .doctor-card .doctor-actions .appointment-btn.data-v-3746ec96 {
+  height: 64rpx;
+  line-height: 64rpx;
+  padding: 0 48rpx;
+  background-color: #2ECC71;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8rpx;
+  font-size: 28rpx;
+}
+.appointment-page .tab-content .doctors-list .doctor-card .doctor-actions .contact-btn.data-v-3746ec96 {
+  height: 64rpx;
+  line-height: 64rpx;
+  padding: 0 36rpx;
+  border-radius: 8rpx;
+  border: 1rpx solid #2ECC71;
+  color: #2ECC71;
+  background-color: #FFFFFF;
+  font-size: 28rpx;
+}

@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "聊天",
+  "usingComponents": {
+    "message-bubble": "../../components/message-bubble/message-bubble"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "pages": [
+    "pages/login/index",
+    "pages/home/index",
+    "pages/home/article-detail",
+    "pages/appointment/index",
+    "pages/appointment/resource-detail",
+    "pages/appointment/appointment-form",
+    "pages/message/index",
+    "pages/message/chat",
+    "pages/profile/index",
+    "pages/profile/health-record",
+    "pages/profile/my-appointments",
+    "pages/profile/doctor-appointments",
+    "pages/ai-consult/index",
+    "pages/register/index"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "医疗资源智能预约平台",
+    "navigationBarBackgroundColor": "#2ECC71",
+    "backgroundColor": "#F5F7FA"
+  },
+  "tabBar": {
+    "color": "#7A7E83",
+    "selectedColor": "#2ECC71",
+    "borderStyle": "black",
+    "backgroundColor": "#FFFFFF",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "iconPath": "static/tabbar/home.png",
+        "selectedIconPath": "static/tabbar/home-active.png",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/appointment/index",
+        "iconPath": "static/tabbar/appointment.png",
+        "selectedIconPath": "static/tabbar/appointment-active.png",
+        "text": "预约服务"
+      },
+      {
+        "pagePath": "pages/message/index",
+        "iconPath": "static/tabbar/message.png",
+        "selectedIconPath": "static/tabbar/message-active.png",
+        "text": "消息中心"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "iconPath": "static/tabbar/profile.png",
+        "selectedIconPath": "static/tabbar/profile-active.png",
+        "text": "个人中心"
+      }
+    ]
+  },
+  "usingComponents": {}
+}
